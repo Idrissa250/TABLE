@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .id {
+            background: gold;
+           border: none;
+           margin: auto;
+        }
+        .id .total{
+            background-color:aqua;
+            color: white;
+        }
+        .id th, .id td {
+            border: 1px solid blue;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>        
+</table>
+<table class="id" border="3">
+    <tr>
+        <th>Number</th>
+        <th>Student</th>
+        <th>District</th>
+    </tr>
+    <tr>
+        <td>1.</td>
+        <td>ALICE</td>
+        <td rowspan="3">KAYONZA</td>
+    </tr>
+    <tr>
+        <td>2.</td>
+        <td>PETER</td>
+    </tr>
+    <tr>
+        <td>3.</td>
+        <td>INEZA</td>
+    </tr>
+    <tr>
+        <td>4.</td>
+        <td>CLOUDE</td>
+        <td>GASABO</td>
+    </tr>
+    <tr>
+        <td>5.</td>
+        <td>JEM</td>
+        <td rowspan="2">NYARUGENGE</td>
+    </tr>
+    <tr>
+        <td>6.</td>
+        <td>KEZA</td>
+    </tr>
+    
+    <tr class="total">
+        <td>TOTAL</td>
+        <!-- This cell spans both the 'Student' and 'District' columns -->
+        <td colspan="2">3</td>
+    </tr>    
+    
+</table>
+</body>
+</html>
